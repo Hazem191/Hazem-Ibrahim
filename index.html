@@ -6,6 +6,7 @@
 <title>Hazem Ibrahim · Full Stack .NET Developer</title>
 <meta name="description" content="Hazem Ibrahim, full stack .NET developer in Mansoura, Egypt. ASP.NET Core, EF Core, SQL Server and Angular. First in Class Computer Science graduate, ITI .NET track.">
 <meta name="theme-color" content="#0a192f" id="theme-color-meta">
+<meta name="color-scheme" content="dark light">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hazem Ibrahim · Full Stack .NET Developer">
 <meta property="og:description" content="ASP.NET Core, EF Core, SQL Server and Angular. First in Class Computer Science graduate, ITI .NET track.">
@@ -27,6 +28,8 @@
   --text:#0a192f; --muted:#4a5568; --accent:#0a7ea4; --accent-2:#1d4ed8;
   --shadow:0 14px 34px rgba(10,25,47,.10);
 }
+html{color-scheme:dark}
+html[data-theme="light"]{color-scheme:light}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
@@ -88,7 +91,7 @@ h1 em{font-style:normal;color:var(--accent)}
 .photo-wrap{width:clamp(210px,26vw,290px);height:clamp(210px,26vw,290px)}
 .photo{
   width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 18%;
-  background:radial-gradient(circle at 50% 30%,var(--bg-2),var(--bg));
+  background:radial-gradient(circle at 50% 26%,color-mix(in srgb,var(--accent) 9%,var(--bg-2)),var(--bg-2) 62%,var(--bg));
 }
 
 /* sections */
@@ -361,7 +364,7 @@ footer a:hover{color:var(--accent)}
       </article>
 
       <article class="project reveal">
-        <div class="thumb" data-shot="roadman"><span class="mono-badge">RoadMan</span></div>
+        <div class="thumb"><img src="assets/shots/roadman.jpg" alt="RoadMan project cover" loading="lazy"></div>
         <div class="project-body">
           <div class="project-top"><h3>RoadMan</h3><span class="year">July 2025</span></div>
           <p class="what">Graduation project: a platform that builds a personalised learning path for each user and recommends jobs that fit where they are.</p>
@@ -378,7 +381,7 @@ footer a:hover{color:var(--accent)}
       </article>
 
       <article class="project reveal">
-        <div class="thumb" data-shot="shopsphere"><span class="mono-badge">ShopSphere</span></div>
+        <div class="thumb"><img src="assets/shots/shopsphere.jpg" alt="ShopSphere project cover" loading="lazy"></div>
         <div class="project-body">
           <div class="project-top"><h3>ShopSphere</h3><span class="year">February 2026</span></div>
           <p class="what">An e-commerce web application with product management, a shopping cart and a full checkout.</p>
@@ -396,7 +399,7 @@ footer a:hover{color:var(--accent)}
       </article>
 
       <article class="project reveal">
-        <div class="thumb" data-shot="healthcare"><span class="mono-badge">Healthcare</span></div>
+        <div class="thumb"><img src="assets/shots/healthcare.jpg" alt="Online Healthcare project cover" loading="lazy"></div>
         <div class="project-body">
           <div class="project-top"><h3>Online Healthcare Management</h3><span class="year">January 2026</span></div>
           <p class="what">A web platform for a clinic: appointment booking, medical records and prescriptions, with a dashboard for each role.</p>
