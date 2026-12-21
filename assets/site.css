@@ -255,3 +255,9 @@ footer a:hover{color:var(--accent)}
 @media (max-width:420px){
   .brand span{display:none}
 }
+@media (max-width:380px){
+  .brand{font-size:.85rem}
+  .nav-links a{width:29px;height:29px}
+  .theme-btn{width:34px;height:34px}
+  .nav-tools .lang-btn{padding:0 8px;min-width:30px}
+}
