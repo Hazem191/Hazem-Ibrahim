@@ -33,6 +33,15 @@ nav{
 .nav-links{display:flex;align-items:center;gap:26px}
 .nav-links a{font-size:.88rem;color:var(--muted);transition:color .18s}
 .nav-links a:hover{color:var(--accent)}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.nav-toggle{
+  display:none;place-items:center;width:38px;height:38px;border-radius:50%;padding:0;
+  border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;
+}
+.nav-toggle svg{width:18px;height:18px}
+.nav-toggle .icon-close{display:none}
+nav.open .nav-toggle .icon-menu{display:none}
+nav.open .nav-toggle .icon-close{display:block}
 .theme-btn{
   display:grid;place-items:center;width:38px;height:38px;border-radius:50%;
   border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;transition:transform .18s,border-color .18s;
@@ -187,9 +196,17 @@ footer a:hover{color:var(--accent)}
   .skills,.projects,.edu,.contact-grid,.products-grid{grid-template-columns:1fr}
   .job{grid-template-columns:1fr;gap:10px}
   .job-main{grid-template-columns:1fr;gap:16px}
-  .nav-links{gap:16px}
-  .nav-links a{display:none}
-  .nav-links a[href="#projects"],.nav-links a[href="#contact"]{display:inline}
+  .nav-in{justify-content:flex-start;gap:10px}
+  .nav-toggle{display:grid}
+  .nav-tools{margin-inline-start:auto}
+  .nav-links{
+    position:absolute;top:64px;inset-inline:0;display:none;flex-direction:column;align-items:stretch;gap:0;
+    background:var(--bg-2);border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:6px 4vw 14px;
+  }
+  nav.open .nav-links{display:flex}
+  .nav-links a{display:block;padding:13px 2px;font-size:.98rem;border-top:1px solid var(--line)}
+  .nav-links a:first-child{border-top:0}
   header{padding:112px 0 56px}
   section{padding:56px 0}
 }
@@ -207,8 +224,7 @@ footer a:hover{color:var(--accent)}
 }
 .nav-links a.lang-btn:hover{transform:translateY(-1px);border-color:var(--accent);color:var(--accent)}
 @media (max-width:900px){
-  .nav-links a.lang-btn{display:inline-flex}
-  .nav-links{gap:10px}
+  .nav-tools .lang-btn{display:inline-flex}
 }
 
 /* ---------- Arabic / RTL ---------- */
