@@ -183,7 +183,7 @@ footer a:hover{color:var(--accent)}
 
 @media (max-width:900px){
   .hero{grid-template-columns:1fr;gap:36px}
-  .photo-wrap{order:-1;justify-self:start}
+  .photo-wrap{order:-1;justify-self:center}
   .skills,.projects,.edu,.contact-grid,.products-grid{grid-template-columns:1fr}
   .job{grid-template-columns:1fr;gap:10px}
   .job-main{grid-template-columns:1fr;gap:16px}
