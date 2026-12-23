@@ -157,6 +157,8 @@ h2{font-size:clamp(1.4rem,2.6vw,1.85rem);letter-spacing:-.01em}
 .pcard .plinks{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:.85rem}
 .pcard .note{margin-top:6px;font-size:.76rem;line-height:1.45;color:var(--muted)}
 .pcard .note b{color:var(--text);font-weight:500}
+.pcard.wide{grid-column:1 / -1}
+.pcard.wide p{max-width:96ch}
 
 /* education */
 .edu{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
