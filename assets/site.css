@@ -264,3 +264,6 @@ footer a:hover{color:var(--accent)}
   .theme-btn{width:34px;height:34px}
   .nav-tools .lang-btn{padding:0 8px;min-width:30px}
 }
+
+/* Phone number and other LTR runs inside Arabic text */
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block}
