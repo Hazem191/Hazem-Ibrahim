@@ -267,3 +267,29 @@ footer a:hover{color:var(--accent)}
 
 /* Phone number and other LTR runs inside Arabic text */
 .num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+/* ambient background: two soft glows drifting behind the page */
+.aura{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.aura::before,.aura::after{
+  content:"";position:absolute;width:70vmax;height:70vmax;border-radius:50%;
+  background:radial-gradient(circle,color-mix(in srgb,var(--accent) 18%,transparent) 0%,transparent 62%);
+  filter:blur(46px);opacity:.55;will-change:transform;
+}
+.aura::before{top:-26vmax;left:-18vmax;animation:auraA 46s ease-in-out infinite alternate}
+.aura::after{
+  bottom:-30vmax;right:-22vmax;opacity:.45;
+  background:radial-gradient(circle,color-mix(in srgb,var(--accent-2) 20%,transparent) 0%,transparent 62%);
+  animation:auraB 58s ease-in-out infinite alternate;
+}
+[data-theme="light"] .aura::before{opacity:.30}
+[data-theme="light"] .aura::after{opacity:.22}
+@keyframes auraA{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(14vmax,9vmax,0) scale(1.16)}}
+@keyframes auraB{from{transform:translate3d(0,0,0) scale(1.12)}to{transform:translate3d(-11vmax,-7vmax,0) scale(1)}}
+@media (max-width:640px){
+  .aura::before,.aura::after{filter:blur(30px)}
+  .aura::before{opacity:.42}
+  .aura::after{opacity:.34}
+}
+@media (prefers-reduced-motion:reduce){
+  .aura::before,.aura::after{animation:none}
+}
