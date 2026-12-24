@@ -144,6 +144,17 @@ h2{font-size:clamp(1.4rem,2.6vw,1.85rem);letter-spacing:-.01em}
 .products-head{max-width:92ch;margin-bottom:22px}
 .products-head h3{font-size:1.05rem;margin-bottom:8px}
 .products-head p{color:var(--muted);font-size:.9rem}
+
+/* the store the products came from */
+.storecard{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-inline-start:3px solid var(--accent);border-radius:12px;padding:16px 20px;margin-bottom:16px}
+.storecard .storemark{width:56px;height:56px;border-radius:14px;flex:0 0 auto;display:block}
+.storecard-body{flex:1 1 260px;min-width:0}
+.storecard h4{font-size:1rem;display:flex;align-items:baseline;gap:10px;margin-bottom:4px}
+.storecard .state{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);white-space:nowrap}
+.storecard p{color:var(--muted);font-size:.89rem}
+.storecard .btn{margin-inline-start:auto;white-space:nowrap}
+@media (max-width:560px){.storecard{gap:12px;padding:16px}.storecard .btn{width:100%;justify-content:center;margin-inline-start:0}}
+
 .products-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .pcard{background:var(--card);border:1px solid var(--line);border-inline-start:3px solid var(--accent);border-radius:12px;padding:18px 20px}
 .pcard-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px}
